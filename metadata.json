@@ -1,0 +1,8 @@
+{
+  "name": "Smart Creators Bot",
+  "description": "Cloud media download engine, diagnostic dashboard, and Telegram bot administration service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

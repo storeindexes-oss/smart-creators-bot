@@ -1,0 +1,23 @@
+# .env is committed to git and needed in the image (python-dotenv reads it)
+# .env.*  ← keep excluding other variants
+.env.local
+.env.test
+!.env.example
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+downloads/
+*.mp4
+*.mp3
+*.m4a
+*.webm
+*.mkv
+*_thumb.jpg
+.idea/
+.junie/
+*.iml
+src/
+.git/
+.gitignore
